@@ -28,3 +28,9 @@ Server self-hosted in PHP/MySQL per distribuzione software, gestione licenze e a
 ## Licenza
 
 MIT
+
+## Evoluzione e Changelog
+
+- **Fase 1 — API Licenze Core:** Endpoint iniziali PHP/MySQL per controllo versione e validazione licenze.
+- **Fase 2 — Pannello Admin e Tool Python:** Aggiunta dashboard web (`admin/`), publisher automatico rilasci (`csh_publisher.py`) e updater client (`csh_updater.py`).
+- **Fase 3 — Rilascio Open-Source (`v1.0.0`):** Configurazione tramite variabili d'ambiente, template puliti e documentazione bilingue.

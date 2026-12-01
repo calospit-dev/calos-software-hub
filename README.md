@@ -28,3 +28,9 @@ A self-hosted PHP/MySQL software distribution, licensing, and auto-update server
 ## License
 
 MIT
+
+## Evolution & Changelog
+
+- **Phase 1 — Core Licensing API:** Initial PHP/MySQL endpoints for version checking and license validation.
+- **Phase 2 — Admin Panel & Python Tools:** Added web management dashboard (`admin/`), automated release publisher (`csh_publisher.py`), and client updater (`csh_updater.py`).
+- **Phase 3 — Public Open-Source Release (`v1.0.0`):** Environment-based configuration, sanitized templates, and bilingual documentation.
