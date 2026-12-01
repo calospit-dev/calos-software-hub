@@ -1,0 +1,7 @@
+config/config.local.php
+vendor/
+.env
+storage/releases/*
+!storage/releases/.htaccess
+*.log
+calos-software-hub-deploy.zip

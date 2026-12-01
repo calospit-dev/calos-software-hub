@@ -1,0 +1,8 @@
+# Protezione download diretti - Tutti i file devono passare da api/v1/download.php
+<IfModule mod_authz_core.c>
+    Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+    Order deny,allow
+    Deny from all
+</IfModule>
